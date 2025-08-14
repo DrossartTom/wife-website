@@ -1,0 +1,181 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #00a2c6;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-photo {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 6px rgba(0,0,0,0.2);
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.header-left p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.header-nav {
+  display: flex;
+  gap: 15px;
+}
+
+.header-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.header-nav a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .header-left {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+  padding: 1rem;
+  flex: 1;
+}
+
+section {
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #00a2c6;
+  font-size: 1.5rem;
+}
+
+section p {
+  margin: 0.5rem 0 0;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* ===== OVER MIJ FOTO ===== */
+#over-mij img {
+  display: block;
+  margin: 1rem auto 0;
+  max-width: 70%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== DIENSTEN SPECIFIEKE STYLING ===== */
+.dienst {
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 6px;
+  color: #333;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dienst:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.thuisverpleging {
+  background-color: #e0f7fa;
+  border-left: 4px solid #00a2c6;
+}
+
+.wondzorg {
+  background-color: #fff3e0;
+  border-left: 4px solid #ff9800;
+}
+
+.bloedafname {
+  background-color: #f3e5f5;
+  border-left: 4px solid #9c27b0;
+}
+
+.medicatiebeheer {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+/* ===== CONTACT BUTTONS ===== */
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  background-color: #00a2c6;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #007b94;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #00a2c6;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  /* position: fixed; */ /* Optioneel: fixed footer weghalen als inhoud langer wordt */
+  /* bottom: 0;
+  left: 0;
+  width: 100%; */
+}
