@@ -144,7 +144,7 @@ section p {
   border-left: 4px solid #4caf50;
 }
 
-/* ===== ERVARINGEN CARROUSEL ===== */
+/* ===== ERVARINGEN CAROUSEL ===== */
 .carousel-container {
   position: relative;
   max-width: 800px;
@@ -159,7 +159,7 @@ section p {
 .carousel-track {
   display: flex;
   gap: 16px;
-  transition: transform 0.3s ease;
+  transition: transform 0.5s ease;
 }
 
 .carousel-item {
@@ -176,10 +176,10 @@ section p {
   color: #00a2c6;
 }
 
-/* ===== CAROUSEL BUTTONS AANGEPAST ===== */
+/* Buttons in bottom corners */
 .carousel-button {
   position: absolute;
-  bottom: 10px; /* onderaan */
+  bottom: 10px;
   background-color: #00a2c6;
   color: white;
   border: none;
@@ -191,16 +191,16 @@ section p {
   z-index: 10;
 }
 
+.carousel-button:hover {
+  background-color: #007b94;
+}
+
 .carousel-button.left {
-  left: 10px; /* helemaal links */
+  left: 10px;
 }
 
 .carousel-button.right {
-  right: 10px; /* helemaal rechts */
-}
-
-.carousel-button:hover {
-  background-color: #007b94;
+  right: 10px;
 }
 
 /* ===== BUTTONS ===== */
